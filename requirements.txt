@@ -1,0 +1,7 @@
+mujoco>=3.2
+gymnasium>=1.0
+numpy
+# training / evaluation extras
+stable-baselines3
+torch
+imageio

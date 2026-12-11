@@ -1,0 +1,2 @@
+python scripts/train.py --out runs/go2_official --timesteps 60_000_000
+mjpython scripts/teleop.py --model runs/go2_official
